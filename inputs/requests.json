@@ -1,0 +1,108 @@
+{
+  "hosts": {
+    "desk": {
+      "forms": [
+        "enum",
+        "bool",
+        "code"
+      ],
+      "ways": [
+        "scanner",
+        "clerk"
+      ]
+    },
+    "self": {
+      "forms": [
+        "enum",
+        "bool",
+        "code"
+      ],
+      "ways": [
+        "scanner"
+      ]
+    }
+  },
+  "drafts": [
+    {
+      "id": "A",
+      "revision": 1,
+      "zone": "east",
+      "day": "sat",
+      "badge": {
+        "value": "B3",
+        "way": "scanner"
+      },
+      "needSeat": true
+    },
+    {
+      "id": "B",
+      "revision": 1,
+      "zone": "east",
+      "day": "wed",
+      "badge": {
+        "value": "B4",
+        "way": "scanner"
+      },
+      "needSeat": false
+    },
+    {
+      "id": "P",
+      "revision": 1,
+      "zone": "west",
+      "needSeat": true
+    }
+  ],
+  "episodes": [
+    [
+      "resume",
+      "A",
+      2
+    ],
+    [
+      "use",
+      "self"
+    ],
+    [
+      "use",
+      "desk"
+    ],
+    [
+      "enter",
+      "A",
+      "substitute",
+      "C-1",
+      "clerk"
+    ],
+    [
+      "submit",
+      "A"
+    ],
+    [
+      "resume",
+      "B",
+      2
+    ],
+    [
+      "resume",
+      "P",
+      2
+    ],
+    [
+      "lookup",
+      "historical"
+    ]
+  ],
+  "history": [
+    {
+      "id": "historical",
+      "revision": 1,
+      "zone": "east",
+      "day": "sat",
+      "badge": {
+        "value": "B2",
+        "way": "scanner"
+      },
+      "score": 2
+    }
+  ]
+}

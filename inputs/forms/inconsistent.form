@@ -1,0 +1,3 @@
+ask kind : text when code.present
+ask code : text when kind="east"
+score entry = if code then 2 else 0

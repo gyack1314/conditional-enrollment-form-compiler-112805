@@ -1,0 +1,10 @@
+form spring1
+ask zone : enum [east,west]
+ask day : enum [wed,sat] required
+ask badge : code when zone=east by scanner
+ask substitute : code when zone=east by clerk
+ask needSeat : bool
+choose east when zone=east requires badge or substitute
+choose west when zone=west
+score east = if badge then 2 else 1
+score west = if needSeat then 1 else 0

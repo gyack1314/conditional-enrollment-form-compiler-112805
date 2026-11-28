@@ -1,0 +1,5 @@
+form spring2 extends spring1
+badge only when zone=east and day=wed
+substitute only when zone=east and day=sat
+choose east when zone=east requires visible badge or visible substitute
+score east = if visible badge then 2 else 1
