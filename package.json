@@ -7,6 +7,9 @@
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "compile": "node src/cli/compile.mjs inputs/forms",
+    "scenario": "node src/cli/scenario.mjs inputs/requests.full.json inputs/forms",
+    "inspect": "node inspect-inputs.mjs"
   }
 }

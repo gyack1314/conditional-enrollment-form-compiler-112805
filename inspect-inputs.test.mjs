@@ -9,7 +9,7 @@ import { inspectInputs } from './inspect-inputs.mjs';
 
 const bundled = fileURLToPath(new URL('./inputs/', import.meta.url));
 const cli = fileURLToPath(new URL('./inspect-inputs.mjs', import.meta.url));
-const expected = ["forms/inconsistent.form", "forms/revised.form", "forms/spring.form", "requests.json"];
+const expected = ["forms/inconsistent.form", "forms/revised.form", "forms/spring.form", "requests.full.json", "requests.json"];
 
 test('清单准确列出本项目资料及字节数', async () => {
   const result = await inspectInputs(bundled);
